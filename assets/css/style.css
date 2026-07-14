@@ -1,0 +1,212 @@
+/* ===========================
+   BACKGROUND LOGIN
+=========================== */
+
+body{
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("../img/kampus.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+    margin-top:40px;
+}
+
+/* ===========================
+   CARD LOGIN
+=========================== */
+
+.card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    background:rgba(255,255,255,.95);
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.card-header{
+
+    background:linear-gradient(135deg,#0056b3,#0d6efd);
+
+    text-align:center;
+
+    padding:35px;
+
+}
+
+.card-header img{
+
+    width:90px;
+    height:90px;
+
+    background:white;
+
+    border-radius:50%;
+
+    padding:8px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+.card-header h2{
+
+    color:white;
+
+    font-weight:bold;
+
+    margin-top:15px;
+
+}
+
+.card-header p{
+
+    color:#e9f2ff;
+
+    margin-bottom:0;
+
+}
+
+/* ===========================
+   BODY CARD
+=========================== */
+
+.card-body{
+
+    background:white;
+
+    padding:40px;
+
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+.form-label{
+
+    font-weight:600;
+
+    color:#333;
+
+}
+
+.form-control{
+
+    height:50px;
+
+    border-radius:12px;
+
+    border:1px solid #ced4da;
+
+    transition:.3s;
+
+}
+
+.form-control:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:0 0 10px rgba(13,110,253,.25);
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.btn-primary,
+.btn-success{
+
+    height:50px;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    background:#0d6efd;
+
+    transition:.3s;
+
+}
+
+.btn-primary:hover,
+.btn-success:hover{
+
+    background:#084298;
+
+    transform:scale(1.02);
+
+}
+
+/* ===========================
+   LINK
+=========================== */
+
+a{
+
+    color:#0d6efd;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+a:hover{
+
+    color:#084298;
+
+    text-decoration:underline;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.card{
+
+margin-top:20px;
+
+}
+
+.card-body{
+
+padding:25px;
+
+}
+
+.card-header h2{
+
+font-size:24px;
+
+}
+
+}
